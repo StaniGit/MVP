@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>TaskFlow - Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+
+<body>
+
+<!-- ===================== -->
+<!-- APP CONTAINER -->
+<!-- ===================== -->
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <h2>TaskFlow</h2>
+
+        <ul>
+            <li>Dashboard</li>
+            <li>Kanban</li>
+            <li>Stats</li>
+        </ul>
+    </aside>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- HEADER -->
+        <header class="header">
+
+            <h1>Kanban Board</h1>
+
+            <input id="searchTask" placeholder="Search task...">
+
+            <button id="themeBtn">🌙</button>
+
+            <button onclick="logout()">Logout</button>
+
+        </header>
+
+        <!-- STATS -->
+        <section class="stats">
+
+            <div class="card">
+                <h3>Total</h3>
+                <span id="taskCount">0</span>
+            </div>
+
+            <div class="card">
+                <h3>Done</h3>
+                <span id="doneCount">0</span>
+            </div>
+
+        </section>
+
+        <!-- CREATE TASK -->
+        <section class="create">
+
+            <input id="titleInput" placeholder="Nouvelle tâche...">
+
+            <button onclick="addTask()">+ Add Task</button>
+
+        </section>
+
+        <!-- KANBAN -->
+        <section class="kanban">
+
+            <div class="column">
+                <h3>To Do</h3>
+                <div class="task-list" id="todo"></div>
+            </div>
+
+            <div class="column">
+                <h3>In Progress</h3>
+                <div class="task-list" id="progress"></div>
+            </div>
+
+            <div class="column">
+                <h3>Review</h3>
+                <div class="task-list" id="review"></div>
+            </div>
+
+            <div class="column">
+                <h3>Done</h3>
+                <div class="task-list" id="done"></div>
+            </div>
+
+        </section>
+
+        <!-- TOAST -->
+        <div id="toast"></div>
+        <div id="emptyState">
+    Aucune tâche pour le moment
+</div>
+
+    </main>
+
+</div>
+
+<!-- ===================== -->
+<!-- JS -->
+<!-- ===================== -->
+<script src="js/storage.js"></script>
+<script src="js/authGuard.js"></script>
+<script src="js/kanban.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

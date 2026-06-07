@@ -1,0 +1,48 @@
+/* =========================
+   KANBAN DESIGN
+   ========================= */
+
+.stats {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.card {
+    background: var(--card);
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* kanban */
+.kanban {
+    display: flex;
+    gap: 15px;
+}
+
+/* column */
+.column {
+    background: #e2e8f0;
+    padding: 15px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+/* task */
+.task {
+    background: white;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+    cursor: grab;
+}
+
+/* priority */
+.low { border-left: 5px solid green; }
+.medium { border-left: 5px solid orange; }
+.high { border-left: 5px solid red; }
+
+/* drag effect */
+.dragging {
+    opacity: 0.5;
+}
